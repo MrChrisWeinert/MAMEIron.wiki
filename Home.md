@@ -1,9 +1,7 @@
-Welcome to the MAMEIron wiki!
+# Controls
 
-Controls
+# Favorites
 
-Favorites
+# Scrolling...
 
-Scrolling...
-
-[[Game Filters]]
+# [[Game Filters]]
