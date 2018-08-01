@@ -6,4 +6,4 @@ Favorites
 
 Scrolling...
 
-Game Filters
+[[Game Filters]]
